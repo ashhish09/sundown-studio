@@ -10,7 +10,6 @@
   font-weight: normal;
   font-style: normal;
 }
-
 * {
   margin: 0;
   padding: 0;
@@ -29,7 +28,6 @@ body {
   width: 100%;
   background-color: var(--bg);
 }
-
 .main {
   .page1 {
     width: 100%;
@@ -263,19 +261,17 @@ body {
       }
     }
   }
+
   .page3 {
     width: 100%;
     min-height: 100vh;
     position: relative;
     background-color: var(--bg);
     margin-bottom: 110px;
-
     .mainn {
       display: flex;
       width: 100%;
       min-height: inherit;
-      
-
       .left {
         flex: 0 0 78%;
         background-color: var(--bg);
@@ -293,7 +289,6 @@ body {
           letter-spacing: -2px;
         }
       }
-
       .right {
         flex: 0 0 22%;
         background-color: var(--bg);
@@ -325,31 +320,32 @@ body {
       top: 35%;
       left: 27%;
       filter: blur(20px);
-      animation: skeww 6s infinite ease-in-out;
+      animation-name: skeww;
       animation-duration: 6s;
       animation-iteration-count: infinite;
       animation-direction: alternate;
       animation-timing-function: ease-in-out;
     }
-    @keyframes skeww {
-      0% {
-        from {
-          filter: blur(20px);
-          transform: translate(10%, -10%) skew(0);
-        }
 
-        to {
-          filter: blur(30px);
-          transform: translate(-10%, 10%) skew(-12deg);
-        }
+    @keyframes skeww {
+      from {
+        filter: blur(20px);
+        transform: translate(10%, -10%) skew(0);
+      }
+
+      to {
+        filter: blur(30px);
+        transform: translate(-10%, 10%) skew(-12deg);
       }
     }
-    .page4 {
-      width: 100%;
-      min-height: 100vh;
-      position: relative;
-      background-color: var(--bg);
-      z-index: -1;
-    }
+  }
+
+  .page4 {
+    width: 100%;
+    min-height: 100vh;
+    position: relative;
+    background-color: var(--white);
+    z-index: -1;
+    border: 1px solid red;
   }
 }
