@@ -8,3 +8,24 @@ html,body{
      width: 100%;
      background-color: black;
 }
+:root{
+     --bg:#EFEAE3;
+     --main:#FE330A;
+     --secc:#FF9831;
+}
+@font-face {
+  font-family: "mediu";
+  src: url("./fonts/NeueHaasDisplay-Mediu.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: "roman";
+  src: url("./fonts/NeueHaasDisplay-Roman.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+
+
+// https://sundown-ivory.vercel.app/video.mp4
