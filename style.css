@@ -31,6 +31,10 @@ body {
   background-color: var(--bg);
 }
 
+.main {
+  position: relative;
+  z-index: 10;
+}
 .main .page1 {
   width: 100%;
   min-height: 100vh;
@@ -213,6 +217,7 @@ body {
   min-height: 30vh;
   padding: 20px 30px;
   color: black;
+  background-color: var(--bg);
   position: relative;
 }
 .main .page2 .textrun {
@@ -255,15 +260,14 @@ body {
 }
 .main .page3 {
   width: 100%;
-  min-height: 100vh;
+  min-height: 95vh;
   position: relative;
-  background-color: var(--bg);
-  margin-bottom: 110px;
 }
 .main .page3 .mainn {
   display: flex;
   width: 100%;
   min-height: inherit;
+  background-color: var(--bg);
 }
 .main .page3 .mainn .left {
   flex: 0 0 78%;
@@ -273,7 +277,7 @@ body {
 }
 .main .page3 .mainn .left h1 {
   position: relative;
-  z-index: 100;
+  z-index: 155000;
   width: 80%;
   font-size: 65px;
   font-weight: 900;
@@ -310,6 +314,7 @@ body {
   position: absolute;
   top: 35%;
   left: 27%;
+  z-index: 100;
   filter: blur(20px);
   animation-name: skeww;
   animation-duration: 6s;
@@ -330,8 +335,195 @@ body {
 .main .page4 {
   width: 100%;
   min-height: 100vh;
+  background-color: var(--bg);
+  padding: 3vw 0;
   position: relative;
-  background-color: var(--white);
-  z-index: -1;
-  border: 1px solid red;
+}
+.main .page4 .elem-container {
+  position: relative;
+}
+.main .page4 .elem-container .image {
+  position: fixed;
+  width: 320px;
+  height: 450px;
+  background-position: center;
+  background-size: cover;
+  border-radius: 10%;
+  top: 10%;
+  left: 50%;
+  z-index: 1000000000000000000000000;
+  display: none;
+}
+.main .page4 .elem-container .elem {
+  width: 100%;
+  height: 150px;
+  background-color: #efeae3;
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid rgb(0, 0, 0);
+  align-items: center;
+  text-align: right;
+  position: relative;
+  padding-left: 35px;
+  overflow: hidden;
+}
+.main .page4 .elem-container .elem .overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: var(--secc);
+  top: -100%;
+  left: 0;
+  transition: all ease 0.3s;
+}
+.main .page4 .elem-container .elem h1 {
+  font-size: 45px;
+  font-family: roman;
+  position: relative;
+  z-index: 100;
+}
+.main .page4 .elem-container .elem .data {
+  padding-right: 35px;
+}
+.main .page4 .elem-container .elem .data h5 {
+  font-size: 20px;
+  position: relative;
+  z-index: 100;
+}
+.main .page4 .elem-container .elem .data p {
+  font-size: 18px;
+  font-weight: 200;
+  position: relative;
+  z-index: 100;
+}
+.main .page4 .elem-container .elem:hover .overlay {
+  top: 0;
+}
+.main .page4 .elem-container .elem:hover .overlay h1 {
+  color: var(--white);
+}
+.main .page4 .elem-container .elem:hover .overlay h5 {
+  color: var(--white);
+  z-index: 100;
+}
+.main .page4 .elem-container .elem:hover .overlay p {
+  color: var(--white);
+  z-index: 100;
+}
+.main .page4 .elem-container:hover .image {
+  display: block;
+}
+.main .page4 .btn {
+  margin-top: 40px;
+  margin-bottom: 50px;
+  padding-left: 30px;
+  width: 12%;
+  height: 20px;
+}
+.main .page4 .btn h4 {
+  padding: 10px 20px;
+  border: 1px solid rgba(0, 0, 0, 0.7058823529);
+  border-radius: 50px;
+  font-weight: 700;
+  color: #000000;
+  transition: all ease 0.4s;
+  position: relative;
+  font-size: 18px;
+  overflow: hidden;
+}
+.main .page4 .btn h4::after {
+  content: "";
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  background-color: black;
+  left: 0;
+  bottom: -100%;
+  border-radius: 50%;
+  transition: all ease 0.4s;
+}
+.main .page4 .btn h4:hover::after {
+  bottom: 0;
+  border-radius: 0;
+}
+.main .page4 .btn h4 a {
+  color: rgba(0, 0, 0, 0.7333333333);
+  text-decoration: none;
+  position: relative;
+  z-index: 9;
+}
+.main .page4 .btn h4:hover a {
+  color: #fff;
+}
+.main .page5 {
+  width: 100%;
+  min-height: 100vh;
+  background-color: var(--bg);
+  display: flex;
+  padding: 0px 40px;
+}
+.main .page5 .left {
+  width: 50%;
+  height: inherit;
+  background-color: var(--black);
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+.main .page5 .left .btnu {
+  border-left: 1px solid rgb(150, 148, 148);
+  padding-left: 35px;
+  width: 40%;
+  height: 33%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.main .page5 .left .btnu h2 {
+  font-size: 55px;
+  font-family: roman;
+  color: rgb(161, 159, 159);
+}
+.main .page5 .left .btnu .mzza {
+  font-size: 60px;
+  transform: translateX(-20px);
+  transition: all ease 0.3s;
+  color: white;
+}
+.main .page5 .left .btnu .szza {
+  font-size: 55;
+}
+.main .page5 .left p {
+  padding-left: 60px;
+  width: 60%;
+  font-size: 15px;
+  font-family: roman;
+  color: rgb(161, 159, 159);
+}
+.main .page5 .right {
+  width: 50%;
+  height: inherit;
+  background-color: var(--black);
+  border-radius: 10px;
+  background-image: url(https://sundown-ivory.vercel.app/page4-1.webp);
+  background-size: cover;
+  background-position: center;
+}
+.main .page6 {
+  height: 65vh;
+  width: 100%;
+  background-color: #EFEAE3;
+  padding: 8vw 2vw;
+}
+.main .page6 .swiper {
+  width: 100%;
+  height: 100%;
+}
+.main .page6 .swiper-slide {
+  width: 30%;
+  border-left: 1px solid #aeadad;
+  padding: 0 2vw;
 }/*# sourceMappingURL=style.css.map */
